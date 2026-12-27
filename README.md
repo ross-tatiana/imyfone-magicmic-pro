@@ -62,3 +62,4 @@ Set up one hotkey for toggling the effect on and off before you do anything else
 Imyfone Magicmic Pro is a product of iMyFone, and the name and interface belong to that vendor. This page is an independent user account, not official documentation, and settings or available voices may differ between releases.
 
 <!-- m:df8f961f23 -->
+
